@@ -1,0 +1,9 @@
+ID,Interesado,Necesidad,Justificacion,Prioridad,Estado_Validacion
+NEED-01,Gerencia de Movilidad y Gestion Ambiental,"Disponer de informacion ambiental y vehicular integrada por zona y periodo.","El caso senala fragmentacion espacial y temporal de la informacion actual.",Alta,Derivada del caso
+NEED-02,Operador del centro de control,"Recibir avisos oportunos y contextualizados ante condiciones criticas.","El caso establece umbrales definidos y alertas locales en menos de 500 ms.",Alta,Derivada del caso
+NEED-03,Analista de movilidad y ambiente,"Consultar historicos consistentes para analizar tendencias y comparar periodos.","Se requiere conservar informacion historica para identificar focos criticos.",Alta,Derivada del caso
+NEED-04,Ciudadano y conductor,"Acceder a informacion comprensible y pertinente sobre las condiciones del entorno vial.","El sistema contempla vistas de informacion para usuarios expuestos en la via.",Media,Inferida - politica publica por validar
+NEED-05,Personal tecnico de operacion y mantenimiento,"Conocer el estado de operacion y detectar perdida de conectividad o fallas de continuidad.","El sistema debe conservar al menos 50 lecturas localmente y sincronizar al volver la red.",Alta,Derivada del caso
+NEED-06,Administrador del sistema,"Gestionar politicas de acceso y diferenciar informacion publica de informacion restringida.","El caso exige definir que informacion es publica y cual requiere autorizacion.",Media,Pendiente de validacion
+NEED-07,Servicio o equipo de analitica futura,"Disponer de registros historicos limpios y estructurados para entrenar modelos predictivos.","La fase futura preve IA para predecir picos de contaminacion 30 minutos antes.",Baja,Derivada del caso (Fase futura)
+NEED-08,Autoridades municipales,"Evaluar zonas criticas de congestion y deterioro ambiental para priorizar intervenciones.","La integracion de trafico y calidad del aire apoya decisiones de gestion urbana.",Media,Inferida

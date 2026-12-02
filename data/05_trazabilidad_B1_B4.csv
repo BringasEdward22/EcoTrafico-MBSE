@@ -1,0 +1,9 @@
+ID_Necesidad,ID_Caso_Uso,ID_Flujo,ID_MoE,Brechas_Observaciones
+NEED-01,UC-01,"FL-01, FL-03, FL-04",MOE-02,"Cubierto: integracion cada 5 s verificable."
+NEED-02,UC-02,"FL-01, FL-02",MOE-01,"Cubierto para umbrales individuales; condicion critica combinada (congestion + aire) pendiente de umbral ambiental."
+NEED-03,UC-03,"FL-01, FL-03",MOE-04,"Brecha parcial: falta definir regla exacta de validacion de datos para calcular cobertura."
+NEED-04,UC-04,FL-05,MOE-05,"Brecha: falta definir politica de datos publicos vs restringidos y MoE especifica para ciudadanos."
+NEED-05,UC-05,"FL-06, FL-07",MOE-03,"Brecha parcial: aclarar si las 50 lecturas minimas son por variable, nodo o registro completo."
+NEED-06,UC-06,FL-07,MOE-04,"Brecha: falta definir matriz de roles y permisos de acceso."
+NEED-07,N/A (Fase futura),FL-08,MOE-06,"Reservado para Fase 2 (analitica predictiva a 30 min); sin caso de uso operativo en Fase 1."
+NEED-08,UC-07,FL-03,MOE-05,"Cubierto a nivel de consulta agregada; instrumento de evaluacion de utilidad pendiente."

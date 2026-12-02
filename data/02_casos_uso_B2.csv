@@ -1,0 +1,8 @@
+ID,Actor_Principal,Nombre_Caso_Uso,Objetivo_Resumido,Necesidad_Relacionada,Estado
+UC-01,Operador del centro de control,"Consultar condiciones integradas de una interseccion","Obtener variables ambientales y flujo vehicular integrados por ubicacion y periodo.",NEED-01,Ejemplo resuelto
+UC-02,Operador del centro de control,"Gestionar alerta por superacion de umbral ambiental","Generar y comunicar alerta local oportuna (< 500 ms) al superar umbrales definidos.",NEED-02,Ejemplo resuelto
+UC-03,Analista de movilidad y ambiente,"Consultar historicos y tendencias","Recuperar series temporales consistentes para comparar zonas y periodos.",NEED-03,Completado
+UC-04,Ciudadano y conductor,"Consultar informacion publica de condiciones ambientales y de transito","Visualizar el estado ambiental y vehicular publico del corredor vial.",NEED-04,Pendiente definir politica publica
+UC-05,Personal tecnico de operacion y mantenimiento,"Gestionar continuidad y sincronizacion ante perdida/restablecimiento de conectividad","Retener localmente al menos 50 lecturas sin red y sincronizar al restablecerse.",NEED-05,Completado
+UC-06,Administrador del sistema,"Revisar calidad y estado de la informacion","Verificar validez de registros, continuidad de datos y reglas de acceso.",NEED-06,Pendiente reglas de validacion
+UC-07,Gerencia de Movilidad y Gestion Ambiental,"Consultar indicadores agregados para apoyar decisiones de gestion","Obtener reportes consolidados por arteria vial para evaluar impacto urbano.",NEED-08,Caso adicional justificado
